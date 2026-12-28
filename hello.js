@@ -1,5 +1,3 @@
 function greet(name) {
-  return `Привет, ${name}!`;
+  return `Здравствуй, ${name}! Добро пожаловать.`;
 }
-
-console.log(greet('мир'));
